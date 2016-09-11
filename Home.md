@@ -4,7 +4,7 @@ Welcome to the ANtICalendar wiki!
 
 It started with our thesis project. We create a CalDAV server, a system to create, store and publish the events related to the University of Havana ([ANtPlanner](https://github.com/UHCalendarTeam/ANtPlanner)).
 
-With the use of this library, is possible to create instances of **VCalendar's** object from  **.ics** files, following the specification given in the protocol **RFC 5545**. This **VCalendar** object, contains the Calendar Component objects and properties of the declared **VCALENDAR** in the iCalendar file. Each one of these Calendar Components, contain its Calendar Component's properties, as defined on the file.
+With the use of this library, is possible to create instances of **VCalendar's** object from  **.ics** files ([Parsing **.ics** files](https://github.com/UHCalendarTeam/ANtICalendar/wiki/Parsing-.ics-files.)), following the specification given in the protocol **RFC 5545**. This **VCalendar** object, contains the Calendar Component objects and properties of the declared **VCALENDAR** in the iCalendar file. Each one of these Calendar Components, contain its Calendar Component's properties, as defined on the file.
 
 Is possible to obtain the string representation of the **VCalendar** object, and even just take the string representation with some Calendar Components and properties.
 
